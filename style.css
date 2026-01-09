@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    
+
+}
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 500px;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.form-group{
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+input[type="text"],
+input[type="email"],
+select{
+    width:100%;
+    padding:10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
+.error-message {
+color: red;
+font-size: 18px;
+margin-top: 5px;
+height: 50px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(13, 94, 171);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+    
+}
+button:hover{
+    background-color:rgb(42, 86, 126);
+}
+
+#messageDisplay{
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: #fff;
+    min-height: 100px;
+    transition: background-color 0.5s, color 0.5s;
+}
+#messageDisplay h2{
+    margin-top: 0;
+}
